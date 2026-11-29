@@ -5,7 +5,7 @@
 A [Homey](https://homey.app) app that turns the **Timeular Tracker** — the eight-faced time-tracking die — into a physical scene selector. Each face becomes a Flow trigger; what a face *does* is decided in your Flows, not in the app.
 
 > [!NOTE]
-> Community app, not affiliated with Timeular. MIT licensed. Status: **v1.0.0**, submitted to the Homey App Store. The Timeular brand is now EARLY (part of TimeTac); the tracker is unchanged.
+> Community app, not affiliated with Timeular. MIT licensed. Status: **v1.0.1**, resubmitted to the Homey App Store after review (build #1 rejected for its store images). The Timeular brand is now EARLY (part of TimeTac); the tracker is unchanged.
 
 ## What it gives you
 
@@ -67,5 +67,6 @@ README.txt           App Store description (plain text)
 
 ## Roadmap
 
-- [ ] Publish to the *Test* channel, then submit for certification.
+- [x] Publish to the *Test* channel, then submit for certification.
+- [ ] Certification of v1.0.1 (new store images, support links).
 - [ ] Announce on the Homey Community forum (`[APP][Pro] Timeular`).

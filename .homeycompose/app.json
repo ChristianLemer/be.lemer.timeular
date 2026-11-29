@@ -1,6 +1,6 @@
 {
   "id": "be.lemer.timeular",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": ">=6.0.0",
   "sdk": 3,
   "platforms": [
@@ -28,5 +28,9 @@
   },
   "author": {
     "name": "Christian Lemer"
+  },
+  "source": "https://github.com/ChristianLemer/be.lemer.timeular",
+  "bugs": {
+    "url": "https://github.com/ChristianLemer/be.lemer.timeular/issues"
   }
 }

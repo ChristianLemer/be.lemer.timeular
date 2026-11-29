@@ -1,4 +1,8 @@
 {
+  "1.0.1": {
+    "en": "New App Store images, support and source links.",
+    "fr": "Nouvelles images pour l'App Store, liens de support et vers le code source."
+  },
   "1.0.0": {
     "en": "First release: one Flow trigger per face, settle time against rolling, battery level.",
     "fr": "Première version : un déclencheur de Flow par face, temps de stabilisation contre le roulement, niveau de batterie."
