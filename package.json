@@ -1,6 +1,6 @@
 {
   "name": "be.lemer.timeular",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Homey app for the Timeular Tracker: turn the die, set the scene.",
   "main": "app.js",
   "license": "MIT",

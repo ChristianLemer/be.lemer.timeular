@@ -1,4 +1,8 @@
 {
+  "1.0.2": {
+    "en": "Link to the Homey Community forum topic.",
+    "fr": "Lien vers le sujet du forum Homey Community."
+  },
   "1.0.1": {
     "en": "New App Store images, support and source links.",
     "fr": "Nouvelles images pour l'App Store, liens de support et vers le code source."
